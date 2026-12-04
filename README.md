@@ -18,12 +18,6 @@ Marblip is a 2D gravity puzzle for mobile. The player turns the world to the lef
 
 This repository is the final project for DGD703 (UI Design). It contains the Unity UI work for Marblip; the game itself is not part of this repository.
 
-## Weekly progress
-
-| Week | Deliverable | Status |
-|------|-------------|--------|
-| 9 | Main Menu | Done |
-
 ## Main Menu (Week 9)
 
 - Scene: `Assets/Scenes/MainMenu.unity`
