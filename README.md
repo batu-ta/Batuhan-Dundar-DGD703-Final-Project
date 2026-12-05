@@ -18,16 +18,6 @@ Marblip is a 2D gravity puzzle for mobile. The player turns the world to the lef
 
 This repository is the final project for DGD703 (UI Design). It contains the Unity UI work for Marblip; the game itself is not part of this repository.
 
-## Main Menu (Week 9)
-
-- Scene: `Assets/Scenes/MainMenu.unity`
-- Script: `Assets/Scripts/UI/MainMenuController.cs`
-- Canvas Scaler set to Scale With Screen Size, reference resolution 1920 × 1080, match 0.5.
-- Background is anchored to stretch across the full screen.
-- Title and buttons (Play / Settings / Quit) are anchored so the layout holds on different screens.
-- A Settings panel opens from the menu and closes with its own Close button.
-- Tested in the Game view with Free Aspect for responsive behaviour.
-
 ## Getting started
 
 1. Install **Unity 6000.3.10f1** through Unity Hub.
