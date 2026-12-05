@@ -20,12 +20,4 @@ public class MainMenuController : MonoBehaviour
     {
         settingsPanel.SetActive(false);
     }
-
-    public void QuitGame()
-    {
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#endif
-        Application.Quit();
-    }
 }
