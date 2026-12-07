@@ -1,3 +1,4 @@
+using DG.Tweening;
 using UnityEngine;
 
 public class FloatMotion : MonoBehaviour
@@ -6,17 +7,21 @@ public class FloatMotion : MonoBehaviour
     [SerializeField] float period = 5.5f;
 
     RectTransform rect;
-    Vector2 origin;
 
     void Awake()
     {
         rect = (RectTransform)transform;
-        origin = rect.anchoredPosition;
     }
 
-    void Update()
+    void Start()
     {
-        float offset = Mathf.Sin(Time.time * Mathf.PI * 2f / period) * amplitude;
-        rect.anchoredPosition = origin + Vector2.up * offset;
+        float y = rect.anchoredPosition.y;
+        rect.anchoredPosition = new Vector2(rect.anchoredPosition.x, y - amplitude);
+        rect.DOAnchorPosY(y + amplitude, period / 2f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine);
+    }
+
+    void OnDestroy()
+    {
+        rect.DOKill();
     }
 }

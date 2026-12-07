@@ -240,6 +240,7 @@ GameObject:
   - component: {fileID: 6339863071730525991}
   - component: {fileID: 7327362641979648778}
   - component: {fileID: 4460014365780827051}
+  - component: {fileID: 2883996593415860793}
   m_Layer: 5
   m_Name: MiniButton
   m_TagString: Untagged
@@ -390,3 +391,18 @@ MonoBehaviour:
   group: {fileID: 6339863071730525991}
   depth: 8
   disabledAlpha: 0.4
+--- !u!114 &2883996593415860793
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6426667558856568808}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48233188d280ddb49ac2936e35c031ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonPunch
+  punch: {x: 0.12, y: 0.12, z: 0.12}
+  duration: 0.3
+  vibrato: 8

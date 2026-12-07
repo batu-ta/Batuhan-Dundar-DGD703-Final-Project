@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 3415149375910474874}
   - component: {fileID: 797945813201999242}
   - component: {fileID: 5686445304129145827}
+  - component: {fileID: 8676717603506190704}
   m_Layer: 5
   m_Name: PlayButton
   m_TagString: Untagged
@@ -165,6 +166,21 @@ MonoBehaviour:
   group: {fileID: 3415149375910474874}
   depth: 8
   disabledAlpha: 0.4
+--- !u!114 &8676717603506190704
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1150200113908594695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48233188d280ddb49ac2936e35c031ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonPunch
+  punch: {x: 0.12, y: 0.12, z: 0.12}
+  duration: 0.3
+  vibrato: 8
 --- !u!1 &4499198416813295993
 GameObject:
   m_ObjectHideFlags: 0
