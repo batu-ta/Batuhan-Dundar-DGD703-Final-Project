@@ -8,7 +8,7 @@
 
 Name: Batuhan Dündar · Student No: 240404021 · GitHub: batu-ta  
 Unity version: 6000.3.10f1  
-Figma board: https://www.figma.com/design/yaq5kRR9B1VRsFdGoXcyaT  
+Figma board: https://www.figma.com/design/yaq5kRR9B1VRsFdGoXcyaT/Marblip-UI  
 Gameplay video: `Video/Batuhan-Dundar-Gameplay.mp4` (added with the final submission)
 
 ---
@@ -41,7 +41,6 @@ Marblip is a 2D gravity puzzle for mobile, played in portrait. The player turns 
   - **Mekorama:** rounded stone blocks that feel like touchable toys.
   - **Two Dots:** a level map that moves world by world, a progress bar and airy, spacious layouts.
   - **Threes!:** game objects with a personality, which is why the marble has a smiling face.
-  - **Alto's Odyssey:** every world has its own colour tone, with little but readable information.
   - **Royal Match:** thick buttons with a hard bottom shadow; punch effects and the "pop" animation of the coin reward.
 - **How the UI helps:**
   - One big main action (PLAY).
