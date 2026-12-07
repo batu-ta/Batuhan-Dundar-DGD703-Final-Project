@@ -8,7 +8,7 @@
 
 Name: Batuhan Dündar · Student No: 240404021 · GitHub: batu-ta  
 Unity version: 6000.3.10f1  
-Figma board: https://www.figma.com/board/8qdpxOSvapVzGQMEaTR6SV  
+Figma board: https://www.figma.com/design/yaq5kRR9B1VRsFdGoXcyaT  
 Gameplay video: `Video/Batuhan-Dundar-Gameplay.mp4` (added with the final submission)
 
 ---
