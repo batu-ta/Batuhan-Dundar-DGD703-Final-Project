@@ -114,6 +114,12 @@ Status: Planned / Wireframed / In Unity / Done
 - **What they liked:**
 - **What I changed after the test:**
 
+
+## 10. AI Usage
+
+- I'm generally using AI for some of major issues within the Unity, and also I prefer to use for Design ideas.
+
+
 ## 11. Credits & Licences
 
 | Asset | Author / Source | Licence |
