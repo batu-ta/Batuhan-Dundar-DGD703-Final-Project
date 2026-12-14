@@ -18,7 +18,7 @@ public class ButtonPunch : MonoBehaviour
     {
         transform.DOKill(true);
         transform.localScale = Vector3.one;
-        transform.DOPunchScale(punch, duration, vibrato);
+        transform.DOPunchScale(punch, duration, vibrato).SetUpdate(true);
     }
 
     void OnDestroy()

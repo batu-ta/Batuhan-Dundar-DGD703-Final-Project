@@ -66,11 +66,12 @@ Marblip is a portrait mobile game, so the reference is portrait; matching by hei
 ```
 Assets/
   Scenes/    Splash, MainMenu, Game
-  Scripts/   ButtonPress, ButtonPunch, FloatMotion, Language, LocalizedText, MainMenuController, ScreenFade, SettingsPanel, SplashScreen, TitleBreathe, ToggleSwitch
+  Scripts/   Board, ButtonPress, ButtonPunch, CoinCounter, FloatMotion, GameController, GameOverPanel, HudView, Language, LevelData, LevelLabel, LocalizedText, MainMenuController, PauseMenu, PopPanel, Progress, ScreenFade, SettingsPanel, SplashScreen, TapZone, TitleBreathe, ToggleSwitch, WinPanel
+  Levels/    Level01, Level02, Level03 (LevelData assets: map rows, move limit, target time)
   Art/UI/    UI_Button_*, UI_Panel_*, UI_Board_*, UI_Background_*, UI_Decor_*, UI_Shape_*
     Icons/   UI_Icon_*
   Fonts/     Nunito Black / ExtraBold / Bold + TMP font assets, OFL.txt
-  Prefabs/   PlayButton, RoundButton, GlassButton, MiniButton, Logo, SettingsPanel
+  Prefabs/   PlayButton, RoundButton, GlassButton, MiniButton, PillButton, Logo, SettingsPanel
   Audio/
   Plugins/   Demigiant/DOTween (plugin, left where it installs)
 Video/       Batuhan-Dundar-Gameplay.mp4 (final submission)
@@ -87,9 +88,9 @@ docs/images/ cover.png
 | 1 | Splash | Logo, glowing marble, loading bar | Main Menu (auto) | Done |
 | 2 | Main Menu | Logo, board preview, Play, Settings, Quit, Map, Marbles, coins | Game Play, Settings | Done |
 | 3 | Settings | Music slider, Effects slider, Vibration toggle, Language dropdown, Back | Main Menu / Pause | Done |
-| 4 | Game Play | Level title, moves, time, coins, move bar, board, Turn left / right, Restart / Undo / Hint, Pause | Pause, Game Over / Win | Wireframed |
-| 5 | Pause | Resume, Settings, Main Menu | Game Play, Settings, Main Menu | Wireframed |
-| 6 | Game Over / Win | Result (Perfect! / Out of moves), moves, time, coins, Restart / Next, Main Menu | Game Play, Main Menu | Wireframed |
+| 4 | Game Play | Level title, moves left with move bar, time and target time, coin wallet, rotating board with walls, spikes, exit and marble, Turn left / right buttons, Pause button | Pause, Game Over / Win | Done |
+| 5 | Pause | Resume, Restart, Settings, Main Menu | Game Play, Settings, Main Menu | Done |
+| 6 | Game Over / Win | Win: Level Complete, 3 stars, moves, time, coin reward, Next / Restart / Main Menu. Game Over: Out of moves or Ouch!, Retry, Main Menu | Game Play, Main Menu | Done |
 
 Status: Planned / Wireframed / In Unity / Done
 
@@ -102,10 +103,17 @@ Status: Planned / Wireframed / In Unity / Done
 | 3 | Board preview | Floating | Always (loop) | DOAnchorPosY + Yoyo | Done |
 | 4 | Splash logo and bar | Scale + fade in, bar fills, then punch | Scene start | Sequence, DOScale, DOFade, DOFillAmount, DOPunchScale | Done |
 | 5 | Settings panel | Pop + fade in, faster close | Open / Close | DOScale, DOFade | Done |
-| 6 | Moves and coins text | Pop | Value changes | DOPunchScale | Planned |
-| 7 | Win / Game Over panel | Scale in + fade | Level ends | DOScale, DOFade | Planned |
+| 6 | Moves and coins text | Pop; moves turn amber in the last two | Value changes | DOPunchScale, DOColor, DOAnchorMax, DOTween.To (coin count-up) | Done |
+| 7 | Win / Game Over panel | Scale in + fade | Level ends | DOScale, DOFade | Done |
 | 8 | Splash marble | Drops in and bounces | Scene start | DOAnchorPosY + OutBounce | Done |
 | 9 | Main Menu | Fade in from dark | Scene load | DOFade | Done |
+| 10 | Board | Turns 90° left or right | Turn button, tap or key | DOTween.To on the rotation, Ease.OutBack | Done |
+| 11 | Marble | Slides to the wall, then squashes on landing | After each turn | DOAnchorPos, DOPunchScale | Done |
+| 12 | Win stars | Three stars pop one after another, then the coin reward counts up | Level won | Sequence, DOScale, DOTween.To, DOPunchScale | Done |
+| 13 | Marble at the exit | Grows, then shrinks and fades into the exit | Level won | Sequence, DOScale, DOFade, DOPunchScale | Done |
+| 14 | Game Over panel | Shakes sideways | Panel opens | DOShakeAnchorPos | Done |
+| 15 | Marble on a spike | Shakes and turns red | Spike hit | DOShakeAnchorPos, DOColor | Done |
+| 16 | Pause panel | Pop + fade in, faster close, works while the game is frozen | Pause / Resume | DOScale, DOFade with SetUpdate(true) | Done |
 
 ## 9. Playtest
 
