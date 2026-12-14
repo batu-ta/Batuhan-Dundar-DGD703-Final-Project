@@ -3,8 +3,13 @@ using UnityEngine.SceneManagement;
 
 public class MainMenuController : MonoBehaviour
 {
-    [SerializeField] GameObject settingsPanel;
+    [SerializeField] SettingsPanel settingsPanel;
     [SerializeField] string gameSceneName = "Game";
+
+    void Start()
+    {
+        settingsPanel.ApplySavedAudio();
+    }
 
     public void PlayGame()
     {
@@ -13,12 +18,17 @@ public class MainMenuController : MonoBehaviour
 
     public void OpenSettings()
     {
-        settingsPanel.SetActive(true);
+        settingsPanel.Open();
     }
 
     public void CloseSettings()
     {
-        settingsPanel.SetActive(false);
+        settingsPanel.Close();
+    }
+
+    public void ToggleLanguage()
+    {
+        Language.Set(Language.Current == Language.English ? Language.Turkish : Language.English);
     }
 
     public void QuitGame()

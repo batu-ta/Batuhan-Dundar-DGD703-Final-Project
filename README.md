@@ -65,28 +65,28 @@ Marblip is a portrait mobile game, so the reference is portrait; matching by hei
 
 ```
 Assets/
-  Scenes/    MainMenu, Game            (Splash is added in Milestone 2)
-  Scripts/   ButtonPress, ButtonPunch, FloatMotion, MainMenuController, SettingsPanel, TitleBreathe
+  Scenes/    Splash, MainMenu, Game
+  Scripts/   ButtonPress, ButtonPunch, FloatMotion, Language, LocalizedText, MainMenuController, ScreenFade, SettingsPanel, SplashScreen, TitleBreathe, ToggleSwitch
   Art/UI/    UI_Button_*, UI_Panel_*, UI_Board_*, UI_Background_*, UI_Decor_*, UI_Shape_*
     Icons/   UI_Icon_*
   Fonts/     Nunito Black / ExtraBold / Bold + TMP font assets, OFL.txt
-  Prefabs/   PlayButton, RoundButton, GlassButton, MiniButton
+  Prefabs/   PlayButton, RoundButton, GlassButton, MiniButton, Logo, SettingsPanel
   Audio/
   Plugins/   Demigiant/DOTween (plugin, left where it installs)
 Video/       Batuhan-Dundar-Gameplay.mp4 (final submission)
 docs/images/ cover.png
 ```
 
-- **Scenes in Build order:** 0 Splash · 1 MainMenu · 2 Game. Splash is added in Milestone 2; for now the order is 0 MainMenu · 1 Game.
+- **Scenes in Build order:** 0 Splash · 1 MainMenu · 2 Game
 - **Naming:** PascalCase, no spaces, no Turkish characters (e.g. `UI_Button_PlayFace.png`, `ButtonPunch.cs`).
 
 ## 7. Screen List
 
 | # | Screen | What's on it | Goes to | Status |
 |---|---|---|---|---|
-| 1 | Splash | Logo, glowing marble, loading bar | Main Menu (auto) | Wireframed |
+| 1 | Splash | Logo, glowing marble, loading bar | Main Menu (auto) | Done |
 | 2 | Main Menu | Logo, board preview, Play, Settings, Quit, Map, Marbles, coins | Game Play, Settings | Done |
-| 3 | Settings | Music slider, Effects slider, Vibration toggle, Language dropdown, Back | Main Menu / Pause | In Unity |
+| 3 | Settings | Music slider, Effects slider, Vibration toggle, Language dropdown, Back | Main Menu / Pause | Done |
 | 4 | Game Play | Level title, moves, time, coins, move bar, board, Turn left / right, Restart / Undo / Hint, Pause | Pause, Game Over / Win | Wireframed |
 | 5 | Pause | Resume, Settings, Main Menu | Game Play, Settings, Main Menu | Wireframed |
 | 6 | Game Over / Win | Result (Perfect! / Out of moves), moves, time, coins, Restart / Next, Main Menu | Game Play, Main Menu | Wireframed |
@@ -100,10 +100,12 @@ Status: Planned / Wireframed / In Unity / Done
 | 1 | All buttons | Punch scale | Click | DOPunchScale | Done |
 | 2 | Logo (MARBLIP title) | Breathing | Always (loop) | DOScale + Yoyo | Done |
 | 3 | Board preview | Floating | Always (loop) | DOAnchorPosY + Yoyo | Done |
-| 4 | Splash logo and bar | Scale + fade in, bar fills, then punch | Scene start | DOScale, DOFade, DOFillAmount, DOPunchScale | Planned |
-| 5 | Settings panel | Pop + fade in, faster close | Open / Close | DOScale, DOFade | Planned |
+| 4 | Splash logo and bar | Scale + fade in, bar fills, then punch | Scene start | Sequence, DOScale, DOFade, DOFillAmount, DOPunchScale | Done |
+| 5 | Settings panel | Pop + fade in, faster close | Open / Close | DOScale, DOFade | Done |
 | 6 | Moves and coins text | Pop | Value changes | DOPunchScale | Planned |
 | 7 | Win / Game Over panel | Scale in + fade | Level ends | DOScale, DOFade | Planned |
+| 8 | Splash marble | Drops in and bounces | Scene start | DOAnchorPosY + OutBounce | Done |
+| 9 | Main Menu | Fade in from dark | Scene load | DOFade | Done |
 
 ## 9. Playtest
 
