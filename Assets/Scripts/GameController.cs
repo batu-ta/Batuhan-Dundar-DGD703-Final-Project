@@ -227,11 +227,12 @@ public class GameController : MonoBehaviour
         state = State.Ended;
 
         int stars = level.StarsFor(movesUsed);
-        int reward = stars * CoinsPerStar;
+        int reward = Mathf.Max(0, stars - Progress.GetStars(current)) * CoinsPerStar;
         int before = Progress.Coins;
         bool lastLevel = current + 1 >= levels.Length;
 
         Progress.Coins = before + reward;
+        Progress.SetStars(current, Mathf.Max(stars, Progress.GetStars(current)));
         Progress.Level = Mathf.Max(Progress.Level, Mathf.Min(current + 1, levels.Length - 1));
         PlayerPrefs.Save();
 

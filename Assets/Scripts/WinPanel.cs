@@ -26,6 +26,7 @@ public class WinPanel : MonoBehaviour
         }
 
         rewardRow.localScale = Vector3.one;
+        rewardRow.gameObject.SetActive(reward > 0);
         movesValue.text = moves + " / " + limit;
         timeValue.text = HudView.FormatTime(time);
         nextButton.SetActive(!lastLevel);

@@ -1967,6 +1967,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: b7faca4cdeea6e8469e4b97c244c0529, type: 2}
   - {fileID: 11400000, guid: b251e17e141f1304fb845b9f9caa8dd1, type: 2}
   - {fileID: 11400000, guid: 3391bb662b145aa438684292590df93d, type: 2}
+  - {fileID: 11400000, guid: 3865d8956bd0470ca85ec96d00fa1f7b, type: 2}
+  - {fileID: 11400000, guid: 32db2c79ad9848108630cab283603892, type: 2}
+  - {fileID: 11400000, guid: 6291aa1f71aa4f3b97fe993e4064ba3a, type: 2}
   board: {fileID: 228279915}
   hud: {fileID: 1242595587}
   levelTitle: {fileID: 1091432271}
@@ -5368,7 +5371,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: -170}
   m_SizeDelta: {x: 780, y: 1290}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &1548071787

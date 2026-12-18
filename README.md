@@ -67,7 +67,7 @@ Marblip is a portrait mobile game, so the reference is portrait; matching by hei
 Assets/
   Scenes/    Splash, MainMenu, Game
   Scripts/   Board, ButtonPress, ButtonPunch, CoinCounter, FloatMotion, GameController, GameOverPanel, HudView, Language, LevelData, LevelLabel, LocalizedText, MainMenuController, PauseMenu, PopPanel, Progress, ScreenFade, SettingsPanel, SplashScreen, TapZone, TitleBreathe, ToggleSwitch, WinPanel
-  Levels/    Level01, Level02, Level03 (LevelData assets: map rows, move limit, target time)
+  Levels/    Level01 to Level06 (LevelData assets: map rows, move limit, target time)
   Art/UI/    UI_Button_*, UI_Panel_*, UI_Board_*, UI_Background_*, UI_Decor_*, UI_Shape_*
     Icons/   UI_Icon_*
   Fonts/     Nunito Black / ExtraBold / Bold + TMP font assets, OFL.txt
@@ -119,10 +119,10 @@ Status: Planned / Wireframed / In Unity / Done
 
 (Filled in class on 17 December.)
 
-- **Tester:**
-- **What confused them:**
-- **What they liked:**
-- **What I changed after the test:**
+- **Testers:** Enes İshakbeyoğlu, Feyza Ergün
+- **What confused them:** Nobody got stuck or ran into a problem. The weak spot both of them pointed at was level variety; Feyza said that without varied levels the mechanic and the visuals feel too simple.
+- **What they liked:** Enes said the flow and the mechanic run at the right pace for a mobile game, and that it can grow into a nice project if the levels become more varied. Feyza saw it as a one-handed game that is good for killing time.
+- **What I changed after the test:** I added three new levels, bringing the game from 3 to 6. They differ in size and layout: Level 4 is a small, tight 6x6 board without spikes, Level 5 is a wide, open 8x8 board where three spikes decide the direction, and Level 6 is a 9x9 maze with the longest solution (13 moves).
 
 
 ## 10. AI Usage
